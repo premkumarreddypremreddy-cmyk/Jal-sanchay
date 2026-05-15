@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background of the tank -->
+    <item android:id="@android:id/background">
+        <shape>
+            <corners android:radius="8dp" />
+            <gradient
+                android:angle="270"
+                android:centerColor="#E0E0E0"
+                android:endColor="#BDBDBD"
+                android:startColor="#F5F5F5" />
+            <stroke android:width="2dp" android:color="#757575" />
+        </shape>
+    </item>
+    <!-- Progress (Water) -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <corners android:radius="8dp" />
+                <gradient
+                    android:angle="270"
+                    android:centerColor="#2196F3"
+                    android:endColor="#1976D2"
+                    android:startColor="#64B5F6" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

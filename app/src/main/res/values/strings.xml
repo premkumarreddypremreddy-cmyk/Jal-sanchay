@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Jal-sanchay</string>
+    <string name="rain_probability_format">Rain Probability: %d%%</string>
+    <string name="weather_unavailable">Weather data unavailable</string>
+    <string name="share_savings_text">I\'m saving the planet one drop at a time! 💧\nMy Jal-Sanchay Progress:\n%1$s\n%2$s\nStart tracking your water savings today!</string>
+    <string name="saved_liters_format">Saved %.2f Liters!</string>
+    <string name="liters_saved_month_format">Liters Saved This Month: %.2f L</string>
+    <string name="lifetime_total_format">Lifetime Total: %.2f L</string>
+    <string name="tank_percentage_format">%d%%</string>
+    <string name="impact_score_format">Impact: ~%d Household Water Days Saved</string>
+    <string name="ai_tip_high">🤖 Your tank is %d%% full! High capacity reached. Consider using this water for gardening or washing floors today to prepare for the next rainfall.</string>
+    <string name="ai_tip_medium">🤖 You have a healthy reserve (%d%%). A great time to use some for non-potable household chores!</string>
+    <string name="ai_tip_low">🤖 Tank at %d%%. Every drop counts! Keep accumulating during the next rainy spell.</string>
+    <string name="ai_tip_empty">🤖 Tank is empty. Check the weather forecast above to plan your next harvest!</string>
+</resources>
